@@ -1,0 +1,16 @@
+{
+  "name": "kodnest-careers-monorepo",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "echo \"Define turbo or app-specific dev scripts later\"",
+    "build": "echo \"Define build pipeline later\"",
+    "lint": "echo \"Add lint step later\"",
+    "test": "echo \"Add test runner later\""
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "packageManager": "pnpm"
+}

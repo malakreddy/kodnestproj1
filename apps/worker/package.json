@@ -1,0 +1,11 @@
+{
+  "name": "@kodnest/apps-worker",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "echo \"Worker dev process will be wired later\"",
+    "build": "echo \"Worker build will be wired later\"",
+    "start": "echo \"Worker start will be wired later\"",
+    "test": "echo \"Add worker tests later\""
+  }
+}

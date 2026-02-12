@@ -1,0 +1,10 @@
+{
+  "name": "@kodnest/config",
+  "private": true,
+  "version": "0.1.0",
+  "main": "src/env.ts",
+  "scripts": {
+    "build": "echo \"Config build will be wired later\"",
+    "test": "echo \"Add config tests later\""
+  }
+}

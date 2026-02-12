@@ -1,0 +1,11 @@
+{
+  "name": "@kodnest/apps-web",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "echo \"Next.js dev server will be wired later\"",
+    "build": "echo \"Next.js build will be wired later\"",
+    "start": "echo \"Next.js start will be wired later\"",
+    "test": "echo \"Add web app tests later\""
+  }
+}

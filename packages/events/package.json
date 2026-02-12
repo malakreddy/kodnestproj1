@@ -1,0 +1,10 @@
+{
+  "name": "@kodnest/events",
+  "private": true,
+  "version": "0.1.0",
+  "main": "src/outbox.ts",
+  "scripts": {
+    "build": "echo \"Events build will be wired later\"",
+    "test": "echo \"Add events tests later\""
+  }
+}

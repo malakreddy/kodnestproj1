@@ -1,0 +1,9 @@
+{
+  "name": "@kodnest/db",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "generate": "echo \"Prisma generate will be wired later\"",
+    "migrate": "echo \"Prisma migrate will be wired later\""
+  }
+}

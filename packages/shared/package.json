@@ -1,0 +1,10 @@
+{
+  "name": "@kodnest/shared",
+  "private": true,
+  "version": "0.1.0",
+  "main": "src/index.ts",
+  "scripts": {
+    "build": "echo \"Shared build will be wired later\"",
+    "test": "echo \"Add shared tests later\""
+  }
+}

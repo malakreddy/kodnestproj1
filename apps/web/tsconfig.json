@@ -1,0 +1,14 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "jsx": "preserve",
+    "moduleResolution": "node",
+    "module": "esnext",
+    "target": "esnext",
+    "strict": true,
+    "baseUrl": "./src",
+    "paths": {}
+  },
+  "include": ["next-env.d.ts", "src/**/*", "tests/**/*"],
+  "exclude": ["node_modules"]
+}
